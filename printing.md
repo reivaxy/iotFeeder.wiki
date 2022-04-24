@@ -13,7 +13,7 @@ An about 11 hour print, depending on your settings/printer of course.
 
 It's the bigger part to print, and the only one where one little support is required.
 
-It was designed to be printed vertically, with a little support for the side (which when printing is a bridge) of the infra red sensor insert. Since this side is pierced with 4 holes, the support ensures it's printed cleanly enough so that the IR sensor insert is well adjusted when in place.
+It was designed to be printed vertically, with a little support for the side (which when printing is a bridge) of the infra red sensor insert. Since this face is pierced with 4 holes, the support ensures it's printed cleanly enough so that the IR sensor insert is well adjusted when in place.
 
 ![Main Case](resources/printingCase.jpg)
 
